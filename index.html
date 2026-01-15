@@ -1,0 +1,637 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Riverstone Physical Therapy — Kansas, USA</title>
+  <meta name="description" content="Kansas-based physical therapy for back pain, sports injuries, and post-surgery rehab. Clear plan, measurable progress, and a calm, premium experience." />
+  <meta name="theme-color" content="#0b0e11" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css?v=1" />
+
+  <!-- Local Business / Physiotherapy structured data (safe placeholders) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"MedicalBusiness",
+    "name":"Riverstone Physical Therapy",
+    "description":"Physical therapy in Kansas for back pain, sports injuries, and post-surgery rehab.",
+    "telephone":"+1-555-014-0183",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"123 Main St (Demo Address)",
+      "addressLocality":"Overland Park",
+      "addressRegion":"KS",
+      "postalCode":"66212",
+      "addressCountry":"US"
+    },
+    "areaServed":"Kansas",
+    "url":"https://example.com",
+    "priceRange":"$$",
+    "medicalSpecialty":"PhysicalTherapy"
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Demo ribbon (keeps it honest + useful for portfolio) -->
+  <div class="demo-ribbon" aria-label="Demo website notice">
+    <div class="container demo-ribbon-inner">
+      <span class="demo-dot" aria-hidden="true"></span>
+      <p><strong>Demo website</strong> — content and details are placeholders for portfolio purposes.</p>
+      <a class="demo-link" href="#contact">Request a real version →</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Riverstone Physical Therapy home">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-text">Riverstone <em>PT</em></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#results">Results</a>
+        <a href="#process">Process</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-small" href="#contact">Book a consult →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="pill">
+            Kansas physical therapy • 1:1 care • evidence-based
+          </p>
+
+          <h1>
+            Move without pain — with a clear plan, measurable progress,
+            and a calm clinic experience.
+          </h1>
+
+          <p class="lead">
+            For busy adults who want less guessing and more results.
+            We treat back & neck pain, sports injuries, and post-surgery rehab with a simple system:
+            assess → plan → track → progress.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn" href="#contact">Book a free 10-minute phone consult →</a>
+            <a class="btn btn-ghost" href="#services">See what we treat</a>
+          </div>
+
+          <div class="hero-proof">
+            <div class="proof-item">
+              <span class="proof-kpi">4.9★</span>
+              <span class="proof-label">Average rating (demo)</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-kpi">1:1</span>
+              <span class="proof-label">Sessions with your PT</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-kpi">48h</span>
+              <span class="proof-label">Typical availability (demo)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <h3>Quick self-check</h3>
+            <p>Not sure if PT is right for you? Answer 3 questions — we’ll tell you the next best step.</p>
+          </div>
+
+          <form class="mini-form" action="#contact" method="get">
+            <label>
+              Where does it hurt most?
+              <select name="pain-area">
+                <option>Back</option>
+                <option>Neck/Shoulder</option>
+                <option>Knee</option>
+                <option>Hip</option>
+                <option>Ankle/Foot</option>
+                <option>Other</option>
+              </select>
+            </label>
+
+            <label>
+              How long has it been going on?
+              <select name="duration">
+                <option>Less than 2 weeks</option>
+                <option>2–6 weeks</option>
+                <option>6+ weeks</option>
+                <option>After surgery</option>
+              </select>
+            </label>
+
+            <label>
+              Your goal
+              <select name="goal">
+                <option>Move pain-free day to day</option>
+                <option>Return to sport</option>
+                <option>Get stronger & prevent relapse</option>
+                <option>Recover after surgery</option>
+              </select>
+            </label>
+
+            <button class="btn btn-full" type="submit">Get my next step →</button>
+
+            <p class="fineprint">
+              No spam. Demo form — in real build this would connect to email/CRM.
+            </p>
+          </form>
+        </div>
+      </div>
+
+      <div class="container logos">
+        <p class="logos-title">Trusted frameworks & training (examples)</p>
+        <div class="logos-row" aria-label="Credentials logos">
+          <div class="logo-chip">APTA</div>
+          <div class="logo-chip">McKenzie</div>
+          <div class="logo-chip">SFMA</div>
+          <div class="logo-chip">Dry Needling</div>
+          <div class="logo-chip">Orthopedics</div>
+          <div class="logo-chip">Sports Rehab</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES / OFFER -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>What we treat</h2>
+          <p class="section-lead">
+            Clear scopes, no fluff. If you’re not a fit, we’ll tell you quickly and point you to the right next step.
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Back & neck pain</h3>
+            <p>Assessment + targeted plan to reduce pain, improve mobility, and rebuild confidence.</p>
+            <ul class="ticks">
+              <li>Desk posture & tension</li>
+              <li>Sciatica patterns</li>
+              <li>Strength + motor control</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Sports injuries</h3>
+            <p>Return-to-sport progressions with benchmarks — not vibes.</p>
+            <ul class="ticks">
+              <li>Running, lifting, court sports</li>
+              <li>Load management + tissue capacity</li>
+              <li>Technique refinements</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Post-surgery rehab</h3>
+            <p>A calm, structured progression that protects healing and restores function.</p>
+            <ul class="ticks">
+              <li>ACL / meniscus / shoulder</li>
+              <li>Strength milestones</li>
+              <li>Home plan that makes sense</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Prehab & prevention</h3>
+            <p>For people who want to stay active without flare-ups.</p>
+            <ul class="ticks">
+              <li>Movement screen</li>
+              <li>Strength foundation</li>
+              <li>Relapse prevention plan</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="split">
+          <div class="split-box">
+            <h3>What you get (the offer)</h3>
+            <p>
+              This is the “system” that makes results predictable: clarity, structure, and tracking.
+            </p>
+            <div class="stack">
+              <div class="stack-item">
+                <span class="stack-title">1) 60-minute evaluation</span>
+                <span class="stack-desc">Full assessment + plan you can understand on day one.</span>
+              </div>
+              <div class="stack-item">
+                <span class="stack-title">2) Weekly sessions</span>
+                <span class="stack-desc">Hands-on care + exercises with real progression, not random changes.</span>
+              </div>
+              <div class="stack-item">
+                <span class="stack-title">3) Home program that fits your life</span>
+                <span class="stack-desc">10–15 minutes/day — clear instructions + habit-friendly schedule.</span>
+              </div>
+              <div class="stack-item">
+                <span class="stack-title">4) Progress tracking</span>
+                <span class="stack-desc">Benchmarks so you see what’s improving and what needs work.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="split-box split-highlight">
+            <h3>Free resource</h3>
+            <p class="big">
+              “The 7-minute Daily Back Reset” — a simple routine to reduce stiffness and protect your day.
+            </p>
+            <p class="muted">
+              Perfect as a lead magnet: downloads + email capture (demo).
+            </p>
+
+            <a class="btn btn-full" href="#contact">Send it to me →</a>
+
+            <div class="mini-stats">
+              <div>
+                <span class="k">7 min</span>
+                <span class="l">per day</span>
+              </div>
+              <div>
+                <span class="k">3 moves</span>
+                <span class="l">simple sequence</span>
+              </div>
+              <div>
+                <span class="k">PDF</span>
+                <span class="l">quick guide</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS / METRICS -->
+    <section id="results" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Results people care about</h2>
+          <p class="section-lead">
+            Not vague promises — measurable progress, explained in plain English.
+          </p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric">
+            <div class="metric-k">4–6</div>
+            <div class="metric-l">weeks to feel meaningful change (demo)</div>
+          </div>
+          <div class="metric">
+            <div class="metric-k">10+</div>
+            <div class="metric-l">benchmarks tracked per plan (demo)</div>
+          </div>
+          <div class="metric">
+            <div class="metric-k">1:1</div>
+            <div class="metric-l">care with your PT (no handoffs)</div>
+          </div>
+          <div class="metric">
+            <div class="metric-k">15m</div>
+            <div class="metric-l">home routine designed to stick</div>
+          </div>
+        </div>
+
+        <div class="result-strip">
+          <div class="result-item">
+            <h3>Clarity</h3>
+            <p>You’ll know what’s happening, why it hurts, and what we’re changing — no mystery.</p>
+          </div>
+          <div class="result-item">
+            <h3>Confidence</h3>
+            <p>Progressions built around your goals: stairs, running, lifting, playing with your kids.</p>
+          </div>
+          <div class="result-item">
+            <h3>Control</h3>
+            <p>Relapse prevention so you’re not “starting over” every few months.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>A simple 4-step process</h2>
+          <p class="section-lead">
+            Exactly what happens from first call to discharge — built to reduce anxiety and increase follow-through.
+          </p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-n">01</div>
+            <div class="step-b">
+              <h3>Quick phone consult (free)</h3>
+              <p>We confirm you’re a fit, and what the next best step is.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-n">02</div>
+            <div class="step-b">
+              <h3>Evaluation & diagnosis</h3>
+              <p>Assessment + clear plan, explained so it makes sense immediately.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-n">03</div>
+            <div class="step-b">
+              <h3>Plan + progress tracking</h3>
+              <p>Weekly sessions + home routine. Benchmarks so you see improvement.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-n">04</div>
+            <div class="step-b">
+              <h3>Discharge & prevention plan</h3>
+              <p>We lock in your gains so you don’t keep returning to square one.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-bar">
+          <div>
+            <h3>Want clarity in 10 minutes?</h3>
+            <p class="muted">Tell us what hurts and what you want back. We’ll guide the next step.</p>
+          </div>
+          <a class="btn" href="#contact">Book a consult →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Reviews & outcomes</h2>
+          <p class="section-lead">
+            Short, specific, and result-focused — the only type of social proof that matters.
+          </p>
+        </div>
+
+        <div class="reviews">
+          <article class="review">
+            <p class="stars" aria-hidden="true">★★★★★</p>
+            <p class="quote">“I went from daily back flare-ups to lifting again. The plan was simple and tracked.”</p>
+            <p class="who">— Mark T., Overland Park (demo)</p>
+            <p class="tag">Back pain • strength rebuild</p>
+          </article>
+
+          <article class="review">
+            <p class="stars" aria-hidden="true">★★★★★</p>
+            <p class="quote">“Finally understood why it hurt — and what to do. No random exercises.”</p>
+            <p class="who">— Jenna R., Kansas City area (demo)</p>
+            <p class="tag">Neck/shoulder • desk posture</p>
+          </article>
+
+          <article class="review">
+            <p class="stars" aria-hidden="true">★★★★★</p>
+            <p class="quote">“Post-surgery rehab felt safe and structured. Benchmarks kept me motivated.”</p>
+            <p class="who">— Alex P., KS (demo)</p>
+            <p class="tag">Post-op • milestone tracking</p>
+          </article>
+
+          <article class="review">
+            <p class="stars" aria-hidden="true">★★★★★</p>
+            <p class="quote">“I got back to running without the same knee pain cycle.”</p>
+            <p class="who">— Sam L., KS (demo)</p>
+            <p class="tag">Sports rehab • return to run</p>
+          </article>
+        </div>
+
+        <div class="review-foot">
+          <div class="badge">
+            <span class="badge-k">4.9★</span>
+            <span class="badge-l">Average from 120+ reviews (demo)</span>
+          </div>
+          <a class="btn btn-ghost" href="#contact">Start with a free consult</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>FAQ</h2>
+          <p class="section-lead">The questions people actually ask before booking.</p>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>Do I need a referral?</summary>
+            <p>Depends on your insurance and state rules. In a real build, we’d add exact Kansas details and payer info.</p>
+          </details>
+
+          <details>
+            <summary>How many sessions will I need?</summary>
+            <p>Most plans start with 4–6 weeks. After your evaluation, you’ll get a clear cadence and goals.</p>
+          </details>
+
+          <details>
+            <summary>Will I get exercises to do at home?</summary>
+            <p>Yes — designed to be realistic (10–15 minutes/day) and tied directly to your goal.</p>
+          </details>
+
+          <details>
+            <summary>Do you treat athletes?</summary>
+            <p>Yes — we can build return-to-sport progressions with benchmarks and load management.</p>
+          </details>
+
+          <details>
+            <summary>What if I’m not sure PT is right for me?</summary>
+            <p>That’s exactly why we start with a free 10-minute phone consult.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Book a consult</h2>
+          <p class="section-lead">
+            One clear CTA. Tell us your situation and we’ll respond within 24 hours (demo).
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Contact details (demo)</h3>
+            <p class="muted">
+              Replace these with real clinic information when you deliver to a client.
+            </p>
+
+            <div class="contact-lines">
+              <div class="line">
+                <span class="label">Phone</span>
+                <a href="tel:+15550140183">+1 (555) 014-0183</a>
+              </div>
+              <div class="line">
+                <span class="label">Email</span>
+                <a href="mailto:hello@riverstonept.com">hello@riverstonept.com</a>
+              </div>
+              <div class="line">
+                <span class="label">Location</span>
+                <span>Overland Park, Kansas (demo)</span>
+              </div>
+              <div class="line">
+                <span class="label">Hours</span>
+                <span>Mon–Fri • 8:00–18:00</span>
+              </div>
+            </div>
+
+            <div class="mini-note">
+              <h4>What happens next</h4>
+              <ul class="ticks">
+                <li>We review your message</li>
+                <li>We suggest the best next step</li>
+                <li>You get a booking link or call time</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="contact-card contact-form-card">
+            <h3>Your request</h3>
+
+            <form class="form" action="#" method="post">
+              <div class="row">
+                <label>
+                  Full name
+                  <input type="text" name="name" placeholder="Jane Doe" required />
+                </label>
+
+                <label>
+                  Email
+                  <input type="email" name="email" placeholder="jane@email.com" required />
+                </label>
+              </div>
+
+              <div class="row">
+                <label>
+                  Phone <span class="opt">(optional)</span>
+                  <input type="tel" name="phone" placeholder="+1 (___) ___-____" />
+                </label>
+
+                <label>
+                  Main issue
+                  <select name="issue" required>
+                    <option value="">Select…</option>
+                    <option>Back pain</option>
+                    <option>Neck/shoulder</option>
+                    <option>Knee/hip</option>
+                    <option>Sports injury</option>
+                    <option>Post-surgery rehab</option>
+                    <option>Other</option>
+                  </select>
+                </label>
+              </div>
+
+              <label>
+                Message
+                <textarea name="message" rows="5" placeholder="What’s going on, how long, and your goal?" required></textarea>
+              </label>
+
+              <div class="consent">
+                <label class="check">
+                  <input type="checkbox" required />
+                  <span>I agree to be contacted about my request. (Demo copy)</span>
+                </label>
+              </div>
+
+              <button class="btn btn-full" type="submit">Send request →</button>
+              <p class="fineprint">
+                Demo form. In a real build: form endpoint (Webflow/Netlify/CRM), spam protection, and HIPAA-friendly wording if needed.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-brand">Riverstone PT</p>
+          <p class="muted small">Premium, calm, and conversion-focused landing page — demo build.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-social" aria-label="Social links">
+          <a class="icon-btn" href="#" aria-label="Instagram" title="Instagram">
+            <span aria-hidden="true">⌁</span>
+          </a>
+          <a class="icon-btn" href="#" aria-label="Facebook" title="Facebook">
+            <span aria-hidden="true">f</span>
+          </a>
+          <a class="icon-btn" href="#" aria-label="TikTok" title="TikTok">
+            <span aria-hidden="true">♪</span>
+          </a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p class="muted small">© <span id="year"></span> Riverstone Physical Therapy (Demo). All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="to-top" type="button" aria-label="Back to top">↑</button>
+  </main>
+
+  <script>
+    // Mobile nav
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('nav-open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      nav.classList.remove('nav-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Back to top
+    const btnTop = document.querySelector('.to-top');
+    const onScroll = () => {
+      if (window.scrollY > 420) btnTop.classList.add('show');
+      else btnTop.classList.remove('show');
+    };
+    window.addEventListener('scroll', onScroll);
+    btnTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
